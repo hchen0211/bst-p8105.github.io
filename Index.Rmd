@@ -1,0 +1,27 @@
+---
+title: "Index website"
+output: html_document
+
+---
+
+
+
+# This is Haohua Chen
+
+![](http://media.giphy.com/media/drXGoW1iudhKw/giphy.gif)
+
+You can do eveything you might usually do
+
+That means you can add text
+
+This website is an example coming from [p8105](https://p8105.com/making_websites.html). 
+We're making websites today! Learn more about this site [here](about.html)
+
+
+You can use [Chatgpt](https://chatgpt.com/c/68eefeeb-0b50-832e-92c4-0fb5ea7c79ad)
+
+To show that you can just use RMD like normal, check out [this page](plots.html) with plots.
+
+
+Here's a picture of Ted
+
